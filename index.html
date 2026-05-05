@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern AI Assistant</title>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background elements -->
+    <div class="ambient-background">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <div class="app-layout">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="brand">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2a2 2 0 0 1 2 2c-.11.66-.5 1.18-1 1.5.04.16.05.33.05.5 0 2.2-1.8 4-4 4-2.2 0-4-1.8-4-4 0-.17.01-.34.05-.5-.5-.32-.89-.84-1-1.5a2 2 0 1 1 2-2c-.11.66-.5 1.18-1 1.5.04.16.05.33.05.5s0 0 0 0v1h10v-1c0-.17.01-.34.05-.5-.5-.32-.89-.84-1-1.5a2 2 0 0 1 2-2zM4.93 18.06A8 8 0 0 0 12 22a8 8 0 0 0 7.07-3.94"></path>
+                            <path d="M16 14v1a4 4 0 0 1-8 0v-1"></path>
+                            <path d="M12 10a2 2 0 0 0 2-2"></path>
+                            <path d="M10 8h4"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1>Nova AI</h1>
+                        <span class="status"><span class="status-dot"></span> Active</span>
+                    </div>
+                </div>
+                <button id="clear-btn" class="action-btn" title="New Chat">
+                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 5v14M5 12h14"></path>
+                    </svg>
+                    <span>New Chat</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Messages Area -->
+        <main class="chat-viewport">
+            <div class="chat-box" id="chat-box">
+                <!-- Dynamic messages injected here -->
+            </div>
+            <!-- Spacer to ensure last message isn't hidden by input -->
+            <div class="bottom-spacer"></div>
+        </main>
+
+        <!-- Input Area -->
+        <div class="input-container-wrapper">
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Message Nova..." autocomplete="off">
+                <button id="send-btn" class="send-btn" title="Send Message">
+                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <p class="disclaimer">Nova AI can make mistakes. Consider verifying important information.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
